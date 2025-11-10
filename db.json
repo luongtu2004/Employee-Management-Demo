@@ -1,0 +1,116 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Nguyễn Văn A",
+      "dateOfBirth": "2002-03-15",
+      "gender": "Nam",
+      "email": "nguyenvana@gmail.com",
+      "address": "Hà Nội"
+    },
+    {
+      "id": 2,
+      "name": "Trần Thị B",
+      "dateOfBirth": "2001-07-22",
+      "gender": "Nữ",
+      "email": "tranthib@gmail.com",
+      "address": "Hải Phòng"
+    },
+    {
+      "id": 3,
+      "name": "Lê Văn C",
+      "dateOfBirth": "2000-11-05",
+      "gender": "Nam",
+      "email": "levanc@gmail.com",
+      "address": "Đà Nẵng"
+    },
+    {
+      "id": 4,
+      "name": "Phạm Thị D",
+      "dateOfBirth": "2003-01-18",
+      "gender": "Nữ",
+      "email": "phamthid@gmail.com",
+      "address": "Hồ Chí Minh"
+    },
+    {
+      "id": 5,
+      "name": "Hoàng Minh E",
+      "dateOfBirth": "2002-05-30",
+      "gender": "Nam",
+      "email": "hoangminhe@gmail.com",
+      "address": "Bắc Giang"
+    },
+    {
+      "id": 6,
+      "name": "Vũ Quốc G",
+      "dateOfBirth": "2001-12-21",
+      "gender": "Nam",
+      "email": "vuquocg@gmail.com",
+      "address": "Quảng Ninh"
+    },
+    {
+      "id": 7,
+      "name": "Bùi Thị H",
+      "dateOfBirth": "2004-04-02",
+      "gender": "Nữ",
+      "email": "buithih@gmail.com",
+      "address": "Hà Nam"
+    },
+    {
+      "id": 8,
+      "name": "Ngô Văn I",
+      "dateOfBirth": "2002-08-14",
+      "gender": "Nam",
+      "email": "ngovani@gmail.com",
+      "address": "Nghệ An"
+    },
+    {
+      "id": 9,
+      "name": "Trịnh Thị K",
+      "dateOfBirth": "2003-06-03",
+      "gender": "Nữ",
+      "email": "trinhthik@gmail.com",
+      "address": "Thái Bình"
+    },
+    {
+      "id": 10,
+      "name": "Phan Văn L",
+      "dateOfBirth": "2000-10-10",
+      "gender": "Nam",
+      "email": "phanvanl@gmail.com",
+      "address": "Cần Thơ"
+    },
+    {
+      "id": 11,
+      "name": "Mai Lan M",
+      "dateOfBirth": "2004-02-28",
+      "gender": "Nữ",
+      "email": "mailanm@gmail.com",
+      "address": "Hà Nội"
+    },
+    {
+      "id": 12,
+      "name": "Lương Văn T",
+      "dateOfBirth": "2003-11-24",
+      "gender": "Nam",
+      "email": "luongvant@gmail.com",
+      "address": "Xã Kim Trung, Bắc Giang"
+    },
+    {
+      "id": 13,
+      "name": "Nguyễn Thị N",
+      "dateOfBirth": "2002-09-12",
+      "gender": "Nữ",
+      "email": "nguyenthin@gmail.com",
+      "address": "Hà Nội"
+    },
+    {
+      "name": "luong van tu 123",
+      "dateOfBirth": "2025-11-12",
+      "gender": "Nam",
+      "email": "hoangminhe@example.com",
+      "address": "Bắc Giang",
+      "id": 14
+    }
+  ]
+}
